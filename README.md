@@ -4,6 +4,7 @@
 ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
 Deep learning framework for breast cancer histopathological image classification using EfficientNetB3, FPN, Multi-Scale Attention, and CBAM on the BreaKHis dataset. Achieved up to 86.13% test accuracy with patient-wise stratified splitting and ROC-AUC exceeding 0.92.
 - Project overview
 - Research objective
